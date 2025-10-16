@@ -1,0 +1,27 @@
+# Ignore system files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
+
+# Ignore virtual environments
+env/
+venv/
+
+# Ignore database and media files
+db.sqlite3
+media/
+
+# Ignore logs
+*.log
+
+# Ignore local scripts
+start.sh
+
+# Ignore documentation
+docs/
+
+# Ignore compiled/static cache
+staticfiles/

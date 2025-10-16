@@ -1,0 +1,4 @@
+asgiref==3.10.0
+Django==5.2.7
+django-adminlte3==0.1.6
+sqlparse==0.5.3
